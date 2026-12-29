@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OBED MARKET - Isoko ryawe ryo kuri internet.">
+  <title>OBED MARKET | Ahantu hawe ho guhaha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">O</span><span>OBED <b>MARKET</b></span></a>
+    <nav><a href="#home">Ahabanza</a><a href="#products">Ibicuruzwa</a><a href="pages/about.html">Abo turi bo</a><a href="pages/contact.html">Twandikire</a></nav>
+    <button class="cart-button" id="open-cart" aria-label="Fungura igare">Igare <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">IKAZE KURI OBED MARKET</p>
+        <h1>Gura ibyo ukeneye,<br><em>mu buryo bworoshye.</em></h1>
+        <p>Shakisha ibicuruzwa, shyira ibyo ukunda mu igare, hanyuma utwoherereze commande yawe kuri WhatsApp.</p>
+        <a class="button primary" href="#products">Reba ibicuruzwa</a>
+      </div>
+      <div class="hero-card"><div class="hero-circle">OB</div><p>ISOKO RYAWE<br><strong>RYO KURI INTERNET</strong></p></div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-heading"><div><p class="eyebrow">HITAMO ICYO UKUNDA</p><h2>Ibicuruzwa byacu</h2></div><input id="search" type="search" placeholder="Shakisha igicuruzwa..." aria-label="Shakisha"></div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="trust-strip"><div><strong>✓</strong><span>Guhitamo byoroshye</span></div><div><strong>✓</strong><span>Commande kuri WhatsApp</span></div><div><strong>✓</strong><span>Serivisi yizewe</span></div></section>
+  </main>
+
+  <footer><a class="brand" href="index.html"><span class="brand-mark">O</span><span>OBED <b>MARKET</b></span></a><p>© <span id="year"></span> OBED MARKET. Uburenganzira bwose burabitswe.</p><div><a href="pages/contact.html">Twandikire</a> · <a href="pages/about.html">Abo turi bo</a></div></footer>
+
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <aside class="cart-panel" id="cart-panel" aria-label="Igare ryo guhaha">
+    <div class="cart-head"><h2>Igare ryanjye</h2><button id="close-cart" aria-label="Funga">×</button></div>
+    <div id="cart-items" class="cart-items"><p>Ntacyo urashyiramo.</p></div>
+    <div class="cart-bottom"><p>Igiteranyo: <strong id="cart-total">0 RWF</strong></p><button class="button primary full" id="checkout-button">Komeza kuri commande</button></div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
